@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-06T01:04:01+00:00",
+  "checked_at_utc": "2026-12-07T01:20:04+00:00",
   "hashes_oficiais": {
     "CLT_1943": "7cf5c96ee2ad0ce0cd205beaea89aec6778da363b46de80d5196935ed05767e4",
     "Codigo_Civil_2002": "412516f40fc038b93e1c8d076adee85b97678372fac376dec42e06e8e3ec4fae",
@@ -16,12 +16,13 @@
     "Constituicao_Federal_1988": "3d1ba2ea0abea2c28b298babb4178bc9ef82836d5a3d63ba5c1b1692e41dcb11"
   },
   "ultimo_resultado": {
-    "avisos": [],
+    "avisos": [
+      "Alteração textual oficial confirmada em duas verificações: Constituicao_Federal_1988 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm. Revisão jurídica necessária."
+    ],
     "bloqueios": [
       "lote acima do limite de auditoria: 300 arquivos listados"
     ],
     "notas": [
-      "Variação na página de Constituicao_Federal_1988; aguardando confirmação na próxima verificação.",
       "300 arquivos verificados/listados; integração bloqueada para revisão."
     ]
   },
