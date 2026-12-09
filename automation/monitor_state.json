@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-07T01:20:04+00:00",
+  "checked_at_utc": "2026-12-09T22:36:33+00:00",
   "hashes_oficiais": {
     "CLT_1943": "7cf5c96ee2ad0ce0cd205beaea89aec6778da363b46de80d5196935ed05767e4",
     "Codigo_Civil_2002": "412516f40fc038b93e1c8d076adee85b97678372fac376dec42e06e8e3ec4fae",
@@ -13,6 +13,7 @@
     "Lei_14133_2021": "31a010f80f8007673a6e3dd9b2e5c70ed37b6ee4936a5d18826fef02b93c5b26"
   },
   "mudancas_oficiais_pendentes": {
+    "CLT_1943": "1409459a60c923a0c0be05913e5daa12d9ead933721f37e9e9843207f5da3af5",
     "Constituicao_Federal_1988": "3d1ba2ea0abea2c28b298babb4178bc9ef82836d5a3d63ba5c1b1692e41dcb11"
   },
   "ultimo_resultado": {
@@ -23,6 +24,7 @@
       "lote acima do limite de auditoria: 300 arquivos listados"
     ],
     "notas": [
+      "Variação na página de CLT_1943; aguardando confirmação na próxima verificação.",
       "300 arquivos verificados/listados; integração bloqueada para revisão."
     ]
   },
