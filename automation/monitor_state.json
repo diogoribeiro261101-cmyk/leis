@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-09T22:36:33+00:00",
+  "checked_at_utc": "2026-12-11T00:25:31+00:00",
   "hashes_oficiais": {
     "CLT_1943": "7cf5c96ee2ad0ce0cd205beaea89aec6778da363b46de80d5196935ed05767e4",
     "Codigo_Civil_2002": "412516f40fc038b93e1c8d076adee85b97678372fac376dec42e06e8e3ec4fae",
@@ -14,17 +14,19 @@
   },
   "mudancas_oficiais_pendentes": {
     "CLT_1943": "1409459a60c923a0c0be05913e5daa12d9ead933721f37e9e9843207f5da3af5",
+    "Codigo_Civil_2002": "7e8ad4df11f43035d32d0610f424633920fc327f528603be48abca4fa0acd6d5",
     "Constituicao_Federal_1988": "3d1ba2ea0abea2c28b298babb4178bc9ef82836d5a3d63ba5c1b1692e41dcb11"
   },
   "ultimo_resultado": {
     "avisos": [
-      "Alteração textual oficial confirmada em duas verificações: Constituicao_Federal_1988 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm. Revisão jurídica necessária."
+      "Alteração textual oficial confirmada em duas verificações: Constituicao_Federal_1988 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm. Revisão jurídica necessária.",
+      "Alteração textual oficial confirmada em duas verificações: CLT_1943 — https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm. Revisão jurídica necessária."
     ],
     "bloqueios": [
       "lote acima do limite de auditoria: 300 arquivos listados"
     ],
     "notas": [
-      "Variação na página de CLT_1943; aguardando confirmação na próxima verificação.",
+      "Variação na página de Codigo_Civil_2002; aguardando confirmação na próxima verificação.",
       "300 arquivos verificados/listados; integração bloqueada para revisão."
     ]
   },
