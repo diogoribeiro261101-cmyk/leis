@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-11T00:25:31+00:00",
+  "checked_at_utc": "2026-12-12T00:39:47+00:00",
   "hashes_oficiais": {
     "CLT_1943": "7cf5c96ee2ad0ce0cd205beaea89aec6778da363b46de80d5196935ed05767e4",
     "Codigo_Civil_2002": "412516f40fc038b93e1c8d076adee85b97678372fac376dec42e06e8e3ec4fae",
@@ -20,13 +20,13 @@
   "ultimo_resultado": {
     "avisos": [
       "Alteração textual oficial confirmada em duas verificações: Constituicao_Federal_1988 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm. Revisão jurídica necessária.",
+      "Alteração textual oficial confirmada em duas verificações: Codigo_Civil_2002 — https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm. Revisão jurídica necessária.",
       "Alteração textual oficial confirmada em duas verificações: CLT_1943 — https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm. Revisão jurídica necessária."
     ],
     "bloqueios": [
       "lote acima do limite de auditoria: 300 arquivos listados"
     ],
     "notas": [
-      "Variação na página de Codigo_Civil_2002; aguardando confirmação na próxima verificação.",
       "300 arquivos verificados/listados; integração bloqueada para revisão."
     ]
   },
