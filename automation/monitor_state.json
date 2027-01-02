@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T15:55:56+00:00",
+  "checked_at_utc": "2027-01-02T00:50:10+00:00",
   "hashes_oficiais": {
     "CLT_1943": "7cf5c96ee2ad0ce0cd205beaea89aec6778da363b46de80d5196935ed05767e4",
     "Codigo_Civil_2002": "412516f40fc038b93e1c8d076adee85b97678372fac376dec42e06e8e3ec4fae",
@@ -15,11 +15,10 @@
   "mudancas_oficiais_pendentes": {
     "CLT_1943": "3c20ee1168bceeb5aba079a39a7b08a47b8222df02afd0c6275e0ac90544c9d4",
     "Codigo_Civil_2002": "7e8ad4df11f43035d32d0610f424633920fc327f528603be48abca4fa0acd6d5",
-    "Constituicao_Federal_1988": "a8cad200a7a2beb29c539d185710f518c71bf842a4cdbbcb7fdc53cc4546ca52"
+    "Constituicao_Federal_1988": "486f61c1509282defb72b395772c875efbc87ceba07b7e3c745c6a8743a30d97"
   },
   "ultimo_resultado": {
     "avisos": [
-      "Alteração textual oficial confirmada em duas verificações: Constituicao_Federal_1988 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm. Revisão jurídica necessária.",
       "Alteração textual oficial confirmada em duas verificações: Codigo_Civil_2002 — https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm. Revisão jurídica necessária.",
       "Alteração textual oficial confirmada em duas verificações: CLT_1943 — https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm. Revisão jurídica necessária."
     ],
@@ -27,6 +26,7 @@
       "lote acima do limite de auditoria: 300 arquivos listados"
     ],
     "notas": [
+      "Variação na página de Constituicao_Federal_1988; aguardando confirmação na próxima verificação.",
       "300 arquivos verificados/listados; integração bloqueada para revisão."
     ]
   },
